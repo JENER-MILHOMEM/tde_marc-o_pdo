@@ -7,7 +7,7 @@ class TestCalculator(unittest.TestCase):
 
     def test_sum_positive_numbers(self):
         """Testa a soma de dois números positivos."""
-        self.assertEqual(self.calc.sum(2, 3), 99) # Falha proposital para testar bloqueio do pipeline
+        self.assertEqual(self.calc.sum(2, 3), 5)
 
     def test_sum_negative_numbers(self):
         """Testa a soma de dois números negativos."""
